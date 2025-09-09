@@ -1,0 +1,13 @@
+### Creates a new patient entity
+POST http://localhost:4004/api/patients
+Content-Type: application/json
+
+{
+  "name": "John doe gate test",
+  "email": "testgate_forKafka_Analytics@example.com",
+  "address": "123 main street11",
+  "dateOfBirth": "1995-09-09",
+  "registeredDate": "2024-11-28"
+}
+
+###
